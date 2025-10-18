@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "540361621327",
+    "project_id": "giuakipromax",
+    "storage_bucket": "giuakipromax.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540361621327:android:4104db283c38586343cf3a",
+        "android_client_info": {
+          "package_name": "com.example.giuakipromax"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGbV295memRc5oTaKN_wXVq8dChehwCuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540361621327:android:677657f98cf482a843cf3a",
+        "android_client_info": {
+          "package_name": "com.tan.gki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGbV295memRc5oTaKN_wXVq8dChehwCuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

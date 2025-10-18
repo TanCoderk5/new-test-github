@@ -1,0 +1,57 @@
+name: giuakipromax
+description: "A new Flutter project."
+publish_to: 'none' # Không publish lên pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.9.2 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Image picking & file path
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+  # State management & preferences
+  provider: ^6.0.5
+  shared_preferences: ^2.5.3
+
+  # HTTP requests
+  http: ^0.13.6
+
+  # SQLite database
+  sqflite: ^2.4.2
+
+  # Date formatting
+  intl: ^0.20.2
+
+  # Firebase cho ghi chú đám mây
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  google_sign_in: ^6.2.1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.11.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets: thêm icon app
+  assets:
+    - assets/icons/logo.jpg
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/icons/logo.jpg"
